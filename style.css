@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background: linear-gradient(rgb(59, 223, 59), white, rgb(102, 102, 216));
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero{
+    height: 70vh;
+    width: 24vw;
+    border: 1px solid rgb(29, 20, 8);
+    border-radius: 20px;
+    background-color: rgb(241, 202, 154);
+    animation: left_to_Right 3s 1 ;
+}
+.screen{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 18px auto;
+    border: 1px solid red;
+    background-color: aquamarine;
+    height: 20vh;
+    width: 19vw;
+    color: black;
+
+}
+.content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 18vh;
+}
+.content input{
+    padding: 10px 90px 10px 5px;
+    border-radius: 16px;
+    border: 1px solid white;
+}
+.content button{
+    padding: 10px 37px;
+    height: 17vh;
+    width: 8vw;
+    border-radius: 60%;
+    margin-top: 20px;
+    border: 1px solid rgb(49, 40, 40);
+    background-color: red;
+    font-weight: 500;
+    animation: moveButton ease-in-out 2s infinite alternate;
+}
+.content button:hover{
+    background-color: red;
+    font-weight: bolder;
+    transition: 0.3s ease-in;
+    border: 3px solid white;
+}
+@keyframes left_to_Right {
+    0%{
+      opacity: 0;
+      transform: translateX(-12px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateX(100%);
+        box-shadow: 20px 20px 25px rgb(91, 91, 201);
+    }
+}
+@keyframes moveButton {
+    0%{
+        border: 3px solid rgb(102, 102, 230);
+    }
+    50%{
+        border: 6px solid rgb(110, 37, 179);
+    }
+    80%{
+        border: 10px solid rgb(112, 6, 112);
+    }
+    100%{
+        border: 15px solid rgb(8, 8, 105);
+    }
+}
+@media (min-width: 802px) and (max-width: 1155px) {
+    .hero{
+        width: 36vw;
+    }
+    .screen{
+        width: 30vw;
+    }
+    .content button{
+        height: 17vh;
+        width: 12vw;
+    }
+}
+@media (min-width: 460px) and (max-width: 801px) {
+    .hero{
+        width: 68vw;
+    }
+    .screen{
+        width: 56vw;
+    }
+    .content button{
+        object-fit: cover;
+        height: 17vh;
+        width: 21vw;
+    }  
+}
+@media (min-width: 271px) and (max-width: 459px) {
+    .hero{
+        height: 60vh;
+        width: 80vw;
+    }
+    .screen{
+        width: 68vw;
+    }
+    .content{
+        margin-top: 12vh;
+    }
+    .content input{
+        padding: 10px 24px 10px 3px;
+    }
+    .content button{
+        height: 12vh;
+        width: 23vw;
+    }
+    
+}
